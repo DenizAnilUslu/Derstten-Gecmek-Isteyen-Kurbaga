@@ -1,0 +1,1 @@
+# Derstten-Gecmek-Isteyen-Kurbaga
